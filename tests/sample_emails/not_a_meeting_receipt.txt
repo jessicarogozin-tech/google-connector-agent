@@ -1,0 +1,9 @@
+From: receipts@onlinestore.example.com
+Subject: Your order #48213 has shipped
+
+Hi there,
+
+Your recent order has shipped and is on its way! Track your package
+using the link below. Estimated delivery: 3-5 business days.
+
+Thanks for shopping with us.

@@ -1,0 +1,6 @@
+From: newsletter@techblog.example.com
+Subject: This week in tech: 5 stories you shouldn't miss
+
+This week we cover the latest AI announcements, a deep dive on
+database indexing, and our favorite productivity tools. Grab a coffee
+and enjoy the read!
